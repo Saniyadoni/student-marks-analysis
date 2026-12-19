@@ -4,7 +4,7 @@ marks = {
     "Sadiqa": 70,
     "Tasneem": 90,
     "Saniya": 95,
-    "Ayiza": 80
+    "madiya": 80
 }
 
 # Calculate average marks
